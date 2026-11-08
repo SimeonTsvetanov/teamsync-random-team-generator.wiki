@@ -1,0 +1,11 @@
+{
+  "note": "Files written by scripts/docs-to-wiki.mjs",
+  "images": [
+    "images/create-teams/form-dark.png",
+    "images/create-teams/form-light.png",
+    "images/create-teams/result-dark.png",
+    "images/create-teams/result-light.png",
+    "images/share-results/share-sheet-dark.png",
+    "images/share-results/share-sheet-light.png"
+  ]
+}
